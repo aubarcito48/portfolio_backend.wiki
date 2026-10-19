@@ -1,68 +1,68 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1><span>Backend del CV y Portfolio Web de Nahuel Argandoña</span></h1><p><span>Bienvenidos a la wiki del </span><strong><span>backend del portfolio de Nahuel Argandoña</span></strong><span>, desarrollado con </span><strong><span>Python, Django y PostgreSQL</span></strong><span>.</span></p><p><span>Esta wiki será el punto de acceso a la documentación técnica, la planificación y el seguimiento del backend y su integración con el frontend desarrollado en Angular.</span></p><h2><span>Presentación</span></h2><p><span>Soy Nahuel Argandoña, desarrollador de Córdoba, Argentina, y estoy completando la Tecnicatura Superior en Desarrollo de Software en el Instituto Superior Politécnico de Córdoba (ISPC).</span></p><p><span>Con el frontend terminado, esta etapa busca transformar el portfolio en una aplicación dinámica, incorporando persistencia de datos y herramientas para administrar su contenido.</span></p><h2><span>Objetivo</span></h2><p><span>Desarrollar un backend que permita almacenar, administrar y proporcionar la información del portfolio mediante una API, utilizando Django y PostgreSQL.</span></p><p><span>Se busca actualizar el contenido desde un panel de administración y reflejar esos cambios en el frontend sin modificar sus archivos de contenido.</span></p><h2><span>Alcance del segundo sprint</span></h2><p><span>El </span><strong><span>Sprint 2</span></strong><span> estará enfocado en la implementación del backend, la configuración de la base de datos y la integración con el frontend.</span></p><p><span>El alcance propuesto incluirá:</span></p><ul><li><p><span>Configuración del proyecto con Python y Django.</span></p></li><li><p><span>Configuración de PostgreSQL.</span></p></li><li><p><span>Modelado de los datos del portfolio.</span></p></li><li><p><span>Creación y aplicación de migraciones.</span></p></li><li><p><span>Administración de contenido mediante Django Admin.</span></p></li><li><p><span>Desarrollo de una API para consultar la información publicada.</span></p></li><li><p><span>Integración de la API con el frontend en Angular.</span></p></li><li><p><span>Validación de datos y manejo de errores.</span></p></li><li><p><span>Configuración de permisos para proteger la administración del contenido.</span></p></li><li><p><span>Pruebas del backend y de su integración.</span></p></li><li><p><span>Preparación del despliegue y documentación de la configuración.</span></p></li></ul><p><span>La información que se prevé administrar comprende:</span></p><ul><li><p><span>Perfil y presentación personal.</span></p></li><li><p><span>Biografía y conocimientos técnicos.</span></p></li><li><p><span>Experiencia profesional.</span></p></li><li><p><span>Formación y certificaciones.</span></p></li><li><p><span>Proyectos destacados.</span></p></li><li><p><span>Enlaces profesionales.</span></p></li></ul><p><span>Los modelos, campos y endpoints se definirán en las páginas técnicas de esta wiki y en las tareas del sprint.</span></p><h2><span>Tecnologías previstas</span></h2>
+<!--StartFragment--><html><head></head><body><h1><span>Backend del CV y Portfolio Web de Nahuel Argandoña</span></h1><p><span>Bienvenidos a la wiki del </span><strong><span>backend del portfolio</span></strong><span>, una aplicación destinada a almacenar, administrar y proporcionar la información de mi perfil profesional, formación, experiencia y proyectos de desarrollo de software.</span></p><p><span>Esta wiki será el punto de acceso a la documentación y al seguimiento de la construcción del backend con </span><strong><span>Python, Django y PostgreSQL</span></strong><span>.</span></p><h2><span>Presentación</span></h2><p><span>Soy Nahuel Argandoña, desarrollador de Córdoba, Argentina, y estoy completando la Tecnicatura Superior en Desarrollo de Software en el Instituto Superior Politécnico de Córdoba (ISPC).</span></p><p><span>Este proyecto da continuidad al frontend del portfolio y busca incorporar una fuente dinámica de información, con persistencia de datos y administración de contenido.</span></p><h2><span>Objetivo</span></h2><p><span>Desarrollar un backend que permita gestionar la información del portfolio y ofrecerla al frontend de Angular mediante una API.</span></p><p><span>La administración del contenido se realizará mediante </span><strong><span>Django Admin</span></strong><span>, con acceso restringido a usuarios autorizados.</span></p><p><span>El backend estará preparado para su publicación en </span><strong><span>Render</span></strong><span>, mientras que el frontend continuará alojado en </span><strong><span>Vercel</span></strong><span>. El proveedor de alojamiento de PostgreSQL queda pendiente de definición.</span></p><h2><span>Alcance del segundo sprint</span></h2><p><span>La segunda entrega estará enfocada en una </span><strong><span>versión dinámica</span></strong><span>, con información almacenada en PostgreSQL y consultada desde el frontend mediante una API.</span></p><p><span>Incluirá:</span></p><ul><li><p><span>Configuración del proyecto con Python y Django.</span></p></li><li><p><span>Configuración de entornos y variables de entorno.</span></p></li><li><p><span>Conexión con PostgreSQL.</span></p></li><li><p><span>Creación de modelos y migraciones.</span></p></li><li><p><span>Gestión del perfil y la presentación personal.</span></p></li><li><p><span>Gestión de conocimientos técnicos.</span></p></li><li><p><span>Gestión de experiencia profesional.</span></p></li><li><p><span>Gestión de formación y certificaciones.</span></p></li><li><p><span>Gestión de proyectos destacados y enlaces profesionales.</span></p></li><li><p><span>Administración de contenido mediante Django Admin.</span></p></li><li><p><span>Control de publicación para distinguir contenido público y borradores.</span></p></li><li><p><span>API de consulta pública e integración con Angular.</span></p></li><li><p><span>Validación de datos y manejo de errores.</span></p></li><li><p><span>Autenticación y permisos para la administración.</span></p></li><li><p><span>Pruebas funcionales, de seguridad, integración y regresión.</span></p></li><li><p><span>Preparación del despliegue, verificación de disponibilidad y recuperación de datos.</span></p></li></ul><p><span>La API pública estará orientada a la lectura de contenido. Las modificaciones se realizarán desde Django Admin.</span></p><p><span>El registro de visitantes, el panel de administración en Angular, la carga de archivos y el procesamiento de un formulario de contacto quedan fuera del alcance inicial.</span></p><h2><span>Tecnologías previstas</span></h2>
 Área | Tecnología
 -- | --
 Lenguaje | Python
 Framework backend | Django
-API | Django REST Framework, propuesto
+Desarrollo de API | Django REST Framework, propuesto
 Base de datos | PostgreSQL
 Administración de contenido | Django Admin
-Frontend existente | Angular y TypeScript
+Integración frontend | Angular y TypeScript
 Control de versiones | Git y GitHub
-Publicación del frontend | Vercel
 Publicación del backend | Render, previsto
-Alojamiento de PostgreSQL | Proveedor por definir
+Publicación del frontend | Vercel
+Alojamiento de PostgreSQL | Proveedor pendiente de definición
 Documentación | GitHub Wiki, Word y Excel
 
-<p><span>Estos accesos filtran las issues por su estado o por palabras presentes en su contenido.</span></p><p><span>Las actividades de calidad previstas abarcan:</span></p><ul><li><p><span>Pruebas unitarias de modelos y validaciones.</span></p></li><li><p><span>Pruebas de integración con la base de datos.</span></p></li><li><p><span>Pruebas de endpoints y respuestas de la API.</span></p></li><li><p><span>Verificación de autenticación y permisos.</span></p></li><li><p><span>Pruebas de datos inválidos y manejo de errores.</span></p></li><li><p><span>Pruebas funcionales del frontend conectado al backend.</span></p></li><li><p><span>Pruebas de regresión y recorridos de extremo a extremo con Playwright.</span></p></li></ul><p><span>La accesibilidad de la interfaz seguirá verificándose en el frontend después de integrar los datos dinámicos.</span></p><h2><span>Configuración y seguridad</span></h2><p><span>La configuración deberá contemplar:</span></p><ul><li><p><span>Uso de variables de entorno para credenciales y datos sensibles.</span></p></li><li><p><span>Exclusión de secretos del repositorio.</span></p></li><li><p><span>Restricción de las operaciones de modificación a usuarios autorizados.</span></p></li><li><p><span>Validación de la información recibida.</span></p></li><li><p><span>Configuración de los orígenes permitidos para la integración con el frontend.</span></p></li><li><p><span>Configuración de protección CSRF cuando corresponda al mecanismo de autenticación.</span></p></li><li><p><span>Desactivación del modo de depuración en producción.</span></p></li><li><p><span>Uso de HTTPS en producción.</span></p></li></ul><p><span>Las decisiones de seguridad se documentarán junto con su implementación.</span></p><h2><span>Enlaces</span></h2><ul><li><p><a href="https://github.com/aubarcito48/portfolio"><span>Repositorio actual del portfolio</span></a></p></li><li><p><a href="https://github.com/aubarcito48"><span>Perfil de GitHub</span></a></p></li><li><p><a href="https://www.linkedin.com/in/aubar48/"><span>Perfil de LinkedIn</span></a></p></li></ul><p><strong><span>Repositorio del backend:</span></strong><span> pendiente de definir si será independiente o estará dentro del repositorio actual.</span></p><p><strong><span>URL pública de la API:</span></strong><span> pendiente de despliegue.</span></p><h2><span>Estado actual</span></h2><p><span>Frontend terminado, según el avance informado del proyecto.</span></p><p><span>Backend en etapa de documentación y planificación del Sprint 2. La implementación con Python, Django y PostgreSQL constituye la siguiente etapa.</span></p><p><strong><span>Responsable:</span></strong><span> Nahuel Argandoña.</span></p></body></html><!--EndFragment-->
+<p><span>Las actividades de calidad abarcan pruebas de modelos, validaciones, persistencia, endpoints, autenticación, permisos, seguridad e integración con Angular.</span></p><p><span>También se realizarán pruebas manuales, de regresión y recorridos automatizados con Playwright para verificar el funcionamiento del portfolio conectado al backend.</span></p><p><span>Cada caso comenzará como </span><strong><span>No ejecutado</span></strong><span>. Los resultados se registrarán junto con su fecha, entorno, resultado real y evidencia.</span></p><h2><span>Proyecto destacado</span></h2><h3><span>Portfolio personal con contenido dinámico</span></h3><p><span>Evolución del CV y portfolio web para incorporar administración de contenido y persistencia de datos.</span></p><p><span>El proyecto integrará el frontend desarrollado con Angular con un backend construido con Python y Django, utilizando PostgreSQL como base de datos.</span></p><ul><li><p><a href="https://github.com/aubarcito48/portfolio"><span>Repositorio actual del portfolio</span></a></p></li><li><p><a href="https://github.com/aubarcito48/portfolio/wiki"><span>Wiki del proyecto</span></a></p></li></ul><p><strong><span>Repositorio independiente del backend:</span></strong><span> pendiente de definición.</span></p><p><strong><span>API pública:</span></strong><span> pendiente de implementación y despliegue.</span></p><h2><span>Enlaces</span></h2><ul><li><p><a href="https://github.com/aubarcito48/portfolio"><span>Repositorio de este proyecto</span></a></p></li><li><p><a href="https://github.com/aubarcito48"><span>Perfil de GitHub</span></a></p></li><li><p><a href="https://www.linkedin.com/in/aubar48/"><span>Perfil de LinkedIn</span></a></p></li></ul><p><strong><span>Backend en Render:</span></strong><span> pendiente de despliegue.</span></p><h2><span>Estado actual</span></h2><p><span>Frontend terminado según el avance informado del proyecto.</span></p><p><span>Backend en etapa de documentación y planificación del </span><strong><span>Sprint 2</span></strong><span>, con el documento técnico y la planilla de gestión inicial creados.</span></p><p><span>Las tareas del backend se encuentran pendientes y sus casos de prueba todavía no fueron ejecutados.</span></p><p><strong><span>Responsable:</span></strong><span> Nahuel Argandoña.</span></p></body></html><!--EndFragment-->
 </body>
 </html># Backend del CV y Portfolio Web de Nahuel Argandoña
 
-Bienvenidos a la wiki del **backend del portfolio de Nahuel Argandoña**, desarrollado con **Python, Django y PostgreSQL**.
+Bienvenidos a la wiki del **backend del portfolio**, una aplicación destinada a almacenar, administrar y proporcionar la información de mi perfil profesional, formación, experiencia y proyectos de desarrollo de software.
 
-Esta wiki será el punto de acceso a la documentación técnica, la planificación y el seguimiento del backend y su integración con el frontend desarrollado en Angular.
+Esta wiki será el punto de acceso a la documentación y al seguimiento de la construcción del backend con **Python, Django y PostgreSQL**.
 
 ## Presentación
 
 Soy Nahuel Argandoña, desarrollador de Córdoba, Argentina, y estoy completando la Tecnicatura Superior en Desarrollo de Software en el Instituto Superior Politécnico de Córdoba (ISPC).
 
-Con el frontend terminado, esta etapa busca transformar el portfolio en una aplicación dinámica, incorporando persistencia de datos y herramientas para administrar su contenido.
+Este proyecto da continuidad al frontend del portfolio y busca incorporar una fuente dinámica de información, con persistencia de datos y administración de contenido.
 
 ## Objetivo
 
-Desarrollar un backend que permita almacenar, administrar y proporcionar la información del portfolio mediante una API, utilizando Django y PostgreSQL.
+Desarrollar un backend que permita gestionar la información del portfolio y ofrecerla al frontend de Angular mediante una API.
 
-Se busca actualizar el contenido desde un panel de administración y reflejar esos cambios en el frontend sin modificar sus archivos de contenido.
+La administración del contenido se realizará mediante **Django Admin**, con acceso restringido a usuarios autorizados.
+
+El backend estará preparado para su publicación en **Render**, mientras que el frontend continuará alojado en **Vercel**. El proveedor de alojamiento de PostgreSQL queda pendiente de definición.
 
 ## Alcance del segundo sprint
 
-El **Sprint 2** estará enfocado en la implementación del backend, la configuración de la base de datos y la integración con el frontend.
+La segunda entrega estará enfocada en una **versión dinámica**, con información almacenada en PostgreSQL y consultada desde el frontend mediante una API.
 
-El alcance propuesto incluirá:
+Incluirá:
 
 - Configuración del proyecto con Python y Django.
-- Configuración de PostgreSQL.
-- Modelado de los datos del portfolio.
-- Creación y aplicación de migraciones.
+- Configuración de entornos y variables de entorno.
+- Conexión con PostgreSQL.
+- Creación de modelos y migraciones.
+- Gestión del perfil y la presentación personal.
+- Gestión de conocimientos técnicos.
+- Gestión de experiencia profesional.
+- Gestión de formación y certificaciones.
+- Gestión de proyectos destacados y enlaces profesionales.
 - Administración de contenido mediante Django Admin.
-- Desarrollo de una API para consultar la información publicada.
-- Integración de la API con el frontend en Angular.
+- Control de publicación para distinguir contenido público y borradores.
+- API de consulta pública e integración con Angular.
 - Validación de datos y manejo de errores.
-- Configuración de permisos para proteger la administración del contenido.
-- Pruebas del backend y de su integración.
-- Preparación del despliegue y documentación de la configuración.
+- Autenticación y permisos para la administración.
+- Pruebas funcionales, de seguridad, integración y regresión.
+- Preparación del despliegue, verificación de disponibilidad y recuperación de datos.
 
-La información que se prevé administrar comprende:
+La API pública estará orientada a la lectura de contenido. Las modificaciones se realizarán desde Django Admin.
 
-- Perfil y presentación personal.
-- Biografía y conocimientos técnicos.
-- Experiencia profesional.
-- Formación y certificaciones.
-- Proyectos destacados.
-- Enlaces profesionales.
-
-Los modelos, campos y endpoints se definirán en las páginas técnicas de esta wiki y en las tareas del sprint.
+El registro de visitantes, el panel de administración en Angular, la carga de archivos y el procesamiento de un formulario de contacto quedan fuera del alcance inicial.
 
 ## Tecnologías previstas
 
@@ -70,62 +70,51 @@ Los modelos, campos y endpoints se definirán en las páginas técnicas de esta 
 |---|---|
 | Lenguaje | Python |
 | Framework backend | Django |
-| API | Django REST Framework, propuesto |
+| Desarrollo de API | Django REST Framework, propuesto |
 | Base de datos | PostgreSQL |
 | Administración de contenido | Django Admin |
-| Frontend existente | Angular y TypeScript |
+| Integración frontend | Angular y TypeScript |
 | Control de versiones | Git y GitHub |
-| Publicación del frontend | Vercel |
 | Publicación del backend | Render, previsto |
-| Alojamiento de PostgreSQL | Proveedor por definir |
+| Publicación del frontend | Vercel |
+| Alojamiento de PostgreSQL | Proveedor pendiente de definición |
 | Documentación | GitHub Wiki, Word y Excel |
-
-Las versiones y dependencias se registrarán al configurar el entorno de desarrollo.
-
-## Arquitectura prevista
-
-El sistema estará compuesto por tres partes:
-
-| Componente | Responsabilidad |
-|---|---|
-| Frontend Angular | Presentar la información y consumir la API. |
-| Backend Django | Consultar y validar datos, aplicar permisos y exponer la API. |
-| Base de datos PostgreSQL | Almacenar de forma persistente la información del portfolio. |
-
-El frontend solicitará la información al backend mediante HTTP. Django accederá a PostgreSQL a través de su ORM y devolverá las respuestas de la API en formato JSON.
-
-La administración del contenido se realizará mediante Django Admin, con acceso restringido a usuarios autorizados.
 
 ## Organización del trabajo
 
 El desarrollo se organizará mediante sprints, con planificación, implementación, pruebas y revisión de cada incremento.
 
-El **Sprint 1** estuvo enfocado en construir el frontend estático del portfolio.
+El **Sprint 1** estuvo enfocado en la construcción del frontend estático del portfolio.
 
-El **Sprint 2** incorporará el backend y la base de datos, y conectará el frontend con la información persistida.
+El **Sprint 2** tendrá como objetivo construir el backend, configurar PostgreSQL e integrar la información dinámica con el frontend.
 
-Cada tarea tendrá una descripción, criterios de aceptación y evidencias de validación.
+La planificación inicial del backend contempla:
+
+- **10 historias de usuario.**
+- **20 tareas de desarrollo y validación.**
+- **27 casos de prueba.**
+
+El Gantt utiliza **25 jornadas relativas propuestas**, sujetas a revisión según la disponibilidad y la complejidad del trabajo. No representa fechas de calendario acordadas.
+
+Los identificadores del backend utilizarán el prefijo **BE** para distinguir sus requisitos, historias, tareas y pruebas de los correspondientes al frontend.
 
 ## Documentación
 
-| Documento o página | Contenido | Estado |
+| Documento | Contenido | Estado |
 |---|---|---|
-| Documento del backend | Objetivos, alcance, requisitos, arquitectura y riesgos. | Pendiente de creación |
-| Planilla de gestión | Product Backlog, Sprint Backlog, INVEST, trazabilidad, Gantt y casos de prueba. | Pendiente de incorporar el backend |
-| Instalación y configuración | Entorno virtual, dependencias y variables de entorno. | Pendiente |
-| Modelo de datos | Entidades, campos, relaciones y restricciones. | Pendiente |
-| Documentación de la API | Endpoints, métodos, permisos y ejemplos de solicitudes y respuestas. | Pendiente |
-| Administración de contenido | Configuración y uso de Django Admin. | Pendiente |
-| Pruebas | Casos de prueba, ejecución y resultados. | Pendiente |
-| Despliegue | Publicación del backend y conexión con PostgreSQL. | Pendiente |
+| Documento del backend | Descripción, objetivos, alcance, requisitos, arquitectura, modelos de datos, API, seguridad, riesgos y calidad. | Creado. Enlace pendiente de incorporación. |
+| Planilla de gestión del backend | Product Backlog, Sprint Backlog, INVEST, trazabilidad, Gantt y casos de prueba. | Creada. Enlace pendiente de incorporación. |
 
-Los enlaces se incorporarán cuando los documentos y las páginas estén disponibles.
+Los archivos correspondientes son:
+
+- **Documentacion_Backend_Portfolio_Nahuel_Argandona.docx**
+- **Planificacion_Backend_Portfolio_Nahuel_Argandona.xlsx**
 
 ## Seguimiento de tareas y calidad
 
-Las tareas del backend se gestionarán mediante **GitHub Issues**. Cada issue permitirá consultar su descripción, criterios de aceptación, avances y evidencias.
+Las tareas y las actividades de calidad del backend se gestionarán mediante GitHub Issues. Cada issue permitirá consultar su descripción, criterios de aceptación, avances y evidencias de validación.
 
-Hasta definir si el backend tendrá un repositorio independiente, se utilizará el repositorio actual del portfolio como referencia de seguimiento.
+Los siguientes accesos utilizan el repositorio actual del portfolio. Si el backend se organiza en un repositorio independiente, se actualizarán los enlaces.
 
 | Categoría | Acceso directo |
 |---|---|
@@ -134,52 +123,46 @@ Hasta definir si el backend tendrá un repositorio independiente, se utilizará 
 | Backend | [[Consultar issues de backend](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20backend)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20backend) |
 | Base de datos | [[Consultar issues de PostgreSQL](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20PostgreSQL)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20PostgreSQL) |
 | API e integración | [[Consultar issues de API](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20API)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20API) |
+| Seguridad | [[Consultar issues de seguridad](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20seguridad)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20seguridad) |
 | QA y pruebas | [[Consultar issues de QA y testing](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28QA%20OR%20testing%20OR%20pruebas%29)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28QA%20OR%20testing%20OR%20pruebas%29) |
+| Automatización | [[Consultar issues de automatización y Playwright](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28automatizacion%20OR%20automatizaci%C3%B3n%20OR%20Playwright%29)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20%28automatizacion%20OR%20automatizaci%C3%B3n%20OR%20Playwright%29) |
 | Tareas finalizadas | [[Consultar issues cerradas](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aclosed)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aclosed) |
 
-Estos accesos filtran las issues por su estado o por palabras presentes en su contenido.
+Las actividades de calidad abarcan pruebas de modelos, validaciones, persistencia, endpoints, autenticación, permisos, seguridad e integración con Angular.
 
-Las actividades de calidad previstas abarcan:
+También se realizarán pruebas manuales, de regresión y recorridos automatizados con Playwright para verificar el funcionamiento del portfolio conectado al backend.
 
-- Pruebas unitarias de modelos y validaciones.
-- Pruebas de integración con la base de datos.
-- Pruebas de endpoints y respuestas de la API.
-- Verificación de autenticación y permisos.
-- Pruebas de datos inválidos y manejo de errores.
-- Pruebas funcionales del frontend conectado al backend.
-- Pruebas de regresión y recorridos de extremo a extremo con Playwright.
+Cada caso comenzará como **No ejecutado**. Los resultados se registrarán junto con su fecha, entorno, resultado real y evidencia.
 
-La accesibilidad de la interfaz seguirá verificándose en el frontend después de integrar los datos dinámicos.
+## Proyecto destacado
 
-## Configuración y seguridad
+### Portfolio personal con contenido dinámico
 
-La configuración deberá contemplar:
+Evolución del CV y portfolio web para incorporar administración de contenido y persistencia de datos.
 
-- Uso de variables de entorno para credenciales y datos sensibles.
-- Exclusión de secretos del repositorio.
-- Restricción de las operaciones de modificación a usuarios autorizados.
-- Validación de la información recibida.
-- Configuración de los orígenes permitidos para la integración con el frontend.
-- Configuración de protección CSRF cuando corresponda al mecanismo de autenticación.
-- Desactivación del modo de depuración en producción.
-- Uso de HTTPS en producción.
+El proyecto integrará el frontend desarrollado con Angular con un backend construido con Python y Django, utilizando PostgreSQL como base de datos.
 
-Las decisiones de seguridad se documentarán junto con su implementación.
+- [[Repositorio actual del portfolio](https://github.com/aubarcito48/portfolio)](https://github.com/aubarcito48/portfolio)
+- [[Wiki del proyecto](https://github.com/aubarcito48/portfolio/wiki)](https://github.com/aubarcito48/portfolio/wiki)
+
+**Repositorio independiente del backend:** pendiente de definición.
+
+**API pública:** pendiente de implementación y despliegue.
 
 ## Enlaces
 
-- [[Repositorio actual del portfolio](https://github.com/aubarcito48/portfolio)](https://github.com/aubarcito48/portfolio)
+- [[Repositorio de este proyecto](https://github.com/aubarcito48/portfolio)](https://github.com/aubarcito48/portfolio)
 - [[Perfil de GitHub](https://github.com/aubarcito48)](https://github.com/aubarcito48)
 - [[Perfil de LinkedIn](https://www.linkedin.com/in/aubar48/)](https://www.linkedin.com/in/aubar48/)
 
-**Repositorio del backend:** pendiente de definir si será independiente o estará dentro del repositorio actual.
-
-**URL pública de la API:** pendiente de despliegue.
+**Backend en Render:** pendiente de despliegue.
 
 ## Estado actual
 
-Frontend terminado, según el avance informado del proyecto.
+Frontend terminado según el avance informado del proyecto.
 
-Backend en etapa de documentación y planificación del Sprint 2. La implementación con Python, Django y PostgreSQL constituye la siguiente etapa.
+Backend en etapa de documentación y planificación del **Sprint 2**, con el documento técnico y la planilla de gestión inicial creados.
+
+Las tareas del backend se encuentran pendientes y sus casos de prueba todavía no fueron ejecutados.
 
 **Responsable:** Nahuel Argandoña.
