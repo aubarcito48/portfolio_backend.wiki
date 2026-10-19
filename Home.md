@@ -42,8 +42,8 @@ Las historias de usuario y tareas se documentarán en el backlog y se gestionar�
 
 | Documento | Contenido | Acceso |
 |---|---|---|
-| Documento del backend | Objetivos, alcance, requisitos, arquitectura, modelos, API, seguridad, riesgos y calidad. | Enlace pendiente de incorporación. |
-| Planilla de gestión | Product Backlog, Sprint Backlog, INVEST, trazabilidad, Gantt y casos de prueba. | Enlace pendiente de incorporación. |
+| Documento del backend | Objetivos, alcance, requisitos, arquitectura, modelos, API, seguridad, riesgos y calidad. | [Ver documento](https://docs.google.com/document/d/1vIO3D50xYp-o7tRKEsKuAvmjXwoB5pzE3m53othCYno/edit) |
+| Planilla de gestión | Product Backlog, Sprint Backlog, INVEST, trazabilidad, Gantt y casos de prueba. | [Ver planilla](https://docs.google.com/spreadsheets/d/1aERLo6qA15SJbQvt-vFU_rUNwv-h5O7A-U-Van3OwI4/edit#gid=1520038343) |
 
 ## Seguimiento de tareas y calidad
 
@@ -51,7 +51,6 @@ Las issues permitirán consultar la descripción de cada tarea, sus criterios de
 
 | Categoría | Acceso directo |
 |---|---|
-| Backend | [[Consultar issues de backend](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20backend)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20backend) |
-| Backend pendiente | [[Consultar issues abiertas de backend](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aopen%20backend)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aopen%20backend) |
-| Backend finalizado | [[Consultar issues cerradas de backend](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aclosed%20backend)](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aclosed%20backend) |
-
+| Backend | [Consultar issues de backend](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20backend) |
+| Backend pendiente | [Consultar issues abiertas de backend](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aopen%20backend) |
+| Backend finalizado | [Consultar issues cerradas de backend](https://github.com/aubarcito48/portfolio/issues?q=is%3Aissue%20is%3Aclosed%20backend) |
